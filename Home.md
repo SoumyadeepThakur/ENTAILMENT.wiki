@@ -1,4 +1,4 @@
-Welcome to the ENTAILMENT wiki!
+# Welcome to the ENTAILMENT wiki!
 
 ## Step 1:
 Download SNLI:  
