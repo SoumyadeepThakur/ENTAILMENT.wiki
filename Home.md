@@ -26,7 +26,7 @@ python model.py config.ini <train/test> <name of mapped file>
 The models are stored in /ENTAILMENT/code/dumps folder provided in the path of the config file.
 
 E.g:
-python model.py config.ini train ./data/snli_mapped_train.txt
+python model.py config.ini train ./data/snli_mapped_train.txt or
 python model.py config.ini test ./data/snli_mapped_test.txt
 
 Resource used from: Stanford Natural Language Processing Group https://nlp.stanford.edu/projects/snli
